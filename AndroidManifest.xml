@@ -153,6 +153,11 @@
     <uses-permission android:name="android.permission.CONTROL_SIM_AUTO_PIN_MANAGEMENT" />
     <uses-permission android:name="android.permission.MANAGE_COMPUTER_CONTROL_CONSENT" />
 
+    <!-- Needed so that the pocket mode entry can look up the device doze settings screen. -->
+    <queries>
+        <package android:name="com.abyss.settings.doze" />
+    </queries>
+
     <application
             android:name=".SettingsApplication"
             android:label="@string/settings_label"

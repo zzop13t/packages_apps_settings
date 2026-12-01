@@ -92,6 +92,7 @@ open class DisplayScreen :
                     if (Flags.catalystLockscreenFromDisplaySettings())
                         +LockScreenPreferenceScreen.KEY
                     +AmbientDisplayAlwaysOnPreferenceScreen.KEY
+                    +PocketModePreference()
                 }
             +Category(
                 "category_key_appearance",

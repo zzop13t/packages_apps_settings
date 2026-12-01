@@ -73,6 +73,13 @@
             settings:controller="com.android.settings.display.AmbientDisplayAlwaysOnPreferenceScreenController"
             settings:userRestriction="no_ambient_display" />
 
+        <Preference
+            android:key="pocket_mode"
+            android:title="@string/pocket_mode_title"
+            android:summary="@string/pocket_mode_summary"
+            settings:keywords="@string/keywords_pocket_mode"
+            settings:controller="com.android.settings.display.PocketModePreferenceController" />
+
         <com.android.settingslib.RestrictedPreference
             android:fragment="com.android.settings.display.FoldLockBehaviorSettings"
             android:key="fold_lock_behavior"

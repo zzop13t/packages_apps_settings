@@ -15593,4 +15593,10 @@
     <!-- Search keywords for Human interface device access setting -->
     <string name="keywords_access_hid">hid, human, access, device</string>
     <!-- Access HID end -->
+
+    <!-- Pocket detection entry on the display settings screen. -->
+    <string name="pocket_mode_title">Pocket mode</string>
+    <string name="pocket_mode_summary">Wake the screen and show notifications when you take the phone out of your pocket (requires Always on to be off)</string>
+    <string name="pocket_mode_purpose">Controls the ambient display gestures, including waking the screen when the phone is taken out of a pocket.</string>
+    <string name="keywords_pocket_mode">pocket, proximity, ambient display, gesture, wake</string>
 </resources>
