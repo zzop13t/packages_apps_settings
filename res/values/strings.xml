@@ -15599,4 +15599,69 @@
     <string name="pocket_mode_summary">Wake the screen and show notifications when you take the phone out of your pocket (requires Always on to be off)</string>
     <string name="pocket_mode_purpose">Controls the ambient display gestures, including waking the screen when the phone is taken out of a pocket.</string>
     <string name="keywords_pocket_mode">pocket, proximity, ambient display, gesture, wake</string>
+
+    <!-- Ad blocking (hosts + AdGuard) -->
+    <string name="adblock_title">Ad blocking</string>
+    <string name="adblock_summary">Hosts and AdGuard domain filtering</string>
+    <string name="adblock_enabled_title">Block ads</string>
+    <string name="adblock_enabled_summary">Filter DNS and TLS/HTTP connections using local rules</string>
+    <string name="adblock_status_title">Status</string>
+    <string name="adblock_user_hosts_title">Custom hosts</string>
+    <string name="adblock_user_hosts_summary">Map hostnames to IPv4/IPv6 addresses, or block them with 0.0.0.0</string>
+    <string name="adblock_user_hosts_hint">1.2.3.4 example.com\n0.0.0.0 ads.example.com</string>
+    <string name="adblock_test_title">Test a domain</string>
+    <string name="adblock_test_summary">See which rule matches a hostname</string>
+    <string name="adblock_test_hint">example.com</string>
+    <string name="adblock_test_result_title">Match result</string>
+    <string name="adblock_quic_title">Force QUIC fallback</string>
+    <string name="adblock_quic_summary">Drop UDP 443 so apps fall back to TCP, where the domain is visible</string>
+    <string name="adblock_error_title">Ad blocking</string>
+    <string name="adblock_error_enabling">Could not enable filtering. The kernel or netd rejected the filter chain.</string>
+    <string name="adblock_error_rules">Could not save the rules.</string>
+    <string name="adblock_unavailable">Ad blocking is not available on this build.</string>
+
+    <string name="adblock_sources_title">Rule sources</string>
+    <string name="adblock_sources_summary">Downloaded lists that decide which domains are blocked</string>
+    <string name="adblock_sources_update">Update now</string>
+    <string name="adblock_sources_add">Add source</string>
+    <string name="adblock_sources_add_hint">https://example.com/list.txt</string>
+    <string name="adblock_sources_added">Source added. The download runs in the background.</string>
+    <string name="adblock_sources_started">Update started. Pull to refresh in a moment.</string>
+    <string name="adblock_sources_invalid">Only https:// addresses are accepted.</string>
+    <string name="adblock_sources_never">Not downloaded yet</string>
+    <string name="adblock_sources_status">%1$d sources, %2$d rules</string>
+    <string name="adblock_sources_none">No rule sources configured</string>
+    <string name="adblock_sources_remove_title">Remove %1$s?</string>
+
+    <string name="adblock_sources_add_summary">Paste an https:// address of an AdGuard or hosts list</string>
+    <string name="adblock_sources_list_title">Sources</string>
+    <string name="adblock_source_kind_adguard">AdGuard</string>
+    <string name="adblock_source_kind_hosts">hosts</string>
+    <string name="adblock_source_disabled">disabled</string>
+    <string name="adblock_source_enabled">Enabled</string>
+    <string name="adblock_source_redirect">Allow IP redirection</string>
+    <string name="adblock_source_update">Update</string>
+    <string name="adblock_source_delete">Delete</string>
+    <string name="adblock_source_deleted">Source deleted</string>
+
+    <string name="adblock_status_running">On - %1$d blocked - %2$d rules</string>
+    <string name="adblock_status_stopped">Off</string>
+    <string name="adblock_status_no_daemon">Background service is not running</string>
+    <string name="adblock_status_counters">DNS queries %1$d - blocked %2$d - rewritten %3$d - TLS blocked %4$d</string>
+    <string name="adblock_recent_title">Recently blocked</string>
+    <string name="adblock_recent_summary">Hostnames blocked or redirected recently</string>
+    <string name="adblock_recent_empty">Nothing yet. Browse a few pages and come back.</string>
+    <string name="adblock_recent_blocked">blocked</string>
+    <string name="adblock_recent_rewritten">redirected</string>
+    <string name="adblock_recent_entry">%1$s - %2$s - %3$s</string>
+
+    <string name="adblock_dnslog_title">Recent DNS queries</string>
+    <string name="adblock_dnslog_summary">What the DNS layer actually received</string>
+    <string name="adblock_dnslog_empty">No DNS queries seen yet</string>
+    <string name="adblock_dnslog_entry">%1$s - %2$s - %3$s</string>
+    <string name="adblock_dns_result_pass">not matched</string>
+    <string name="adblock_dns_result_block">blocked</string>
+    <string name="adblock_dns_result_rewrite">redirected</string>
+    <string name="adblock_dns_result_allow">allowed</string>
+    <string name="adblock_status_dns_detail">DNS unmatched %1$d - parse failed %2$d</string>
 </resources>

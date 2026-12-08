@@ -319,6 +319,14 @@
         </activity>
 
         <activity
+            android:name=".Settings$AdBlockSettingsActivity"
+            android:label="@string/adblock_title"
+            android:exported="true">
+            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.android.settings.adblock.AdBlockSettingsFragment"/>
+        </activity>
+
+        <activity
             android:name=".Settings$MobileNetworkActivity"
             android:label="@string/network_settings_title"
             android:configChanges="orientation|screenSize|keyboardHidden"

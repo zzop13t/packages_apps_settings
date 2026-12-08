@@ -105,6 +105,7 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
     public static class VpnSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class AdBlockSettingsActivity extends SettingsActivity { /* empty */ }
     /** Activity for Data saver settings. */
     public static class DataSaverSummaryActivity extends SettingsActivity { /* empty */ }
     public static class DateTimeSettingsActivity extends SettingsActivity { /* empty */ }

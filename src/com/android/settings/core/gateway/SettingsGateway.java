@@ -40,6 +40,8 @@ import com.android.settings.accessibility.ToggleReduceBrightColorsPreferenceFrag
 import com.android.settings.accessibility.VibrationIntensitySettingsFragment;
 import com.android.settings.accessibility.screenmagnification.ui.MagnificationPreferenceFragment;
 import com.android.settings.accessibility.shortcuts.EditShortcutsPreferenceFragment;
+import com.android.settings.adblock.AdBlockSettingsFragment;
+import com.android.settings.adblock.AdBlockSourcesFragment;
 import com.android.settings.accounts.AccountDashboardFragment;
 import com.android.settings.accounts.AccountSyncSettings;
 import com.android.settings.accounts.ChooseAccountFragment;
@@ -365,6 +367,8 @@ public class SettingsGateway {
             StorageDashboardFragment.class.getName(),
             SystemDashboardFragment.class.getName(),
             NetworkDashboardFragment.class.getName(),
+            AdBlockSettingsFragment.class.getName(),
+            AdBlockSourcesFragment.class.getName(),
             ConnectedDeviceDashboardFragment.class.getName(),
             UsbDetailsFragment.class.getName(),
             AppDashboardFragment.class.getName(),

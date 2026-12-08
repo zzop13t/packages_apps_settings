@@ -118,4 +118,11 @@
         android:summary="@string/cellular_security_summary"
         android:order="30"
         settings:controller="com.android.settings.network.CellularSecurityPreferenceController"/>
+
+    <Preference
+        android:fragment="com.android.settings.adblock.AdBlockSettingsFragment"
+        android:key="adblock_settings_entry"
+        android:title="@string/adblock_title"
+        android:summary="@string/adblock_summary"
+        android:order="40" />
 </PreferenceScreen>
