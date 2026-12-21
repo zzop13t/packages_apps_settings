@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="omk_title">OMK key attestation</string>
+    <string name="omk_summary">Custom software KeyMint (keybox, app routing)</string>
+    <string name="omk_category_general">General</string>
+    <string name="omk_category_config">Configuration</string>
+    <string name="omk_status_title">Status</string>
+    <string name="omk_status_fmt">KeyMint service: %1$s\nInjected into keystore2: %2$s\nEnabled: %3$s\nShim: %4$s</string>
+    <string name="omk_enabled_title">Enable OMK</string>
+    <string name="omk_enabled_summary">Route selected apps to the OMK software KeyMint</string>
+    <string name="omk_apps_title">Apps using OMK</string>
+    <string name="omk_apps_summary_count">%1$d apps selected</string>
+    <string name="omk_keybox_title">Keybox</string>
+    <string name="omk_keybox_summary_fmt">Source: %1$s · Level: %2$s · Valid: %3$s</string>
+    <string name="omk_patch_title">Security patch level</string>
+    <string name="omk_patch_summary_fmt">System: %1$s · Vendor: %2$s</string>
+    <string name="omk_patch_dialog_message">Enter a security patch date (YYYY-MM-DD), leave empty or choose Auto to restore the system value.</string>
+    <string name="omk_patch_hint">YYYY-MM-DD or auto</string>
+    <string name="omk_apply">Apply</string>
+    <string name="omk_patch_auto">Auto</string>
+    <string name="omk_yes">yes</string>
+    <string name="omk_no">no</string>
+    <string name="omk_on">yes</string>
+    <string name="omk_off">no</string>
+    <string name="omk_unknown">unknown</string>
+    <string name="omk_keybox_installed">Keybox installed</string>
+    <string name="omk_op_failed">Operation failed: %1$s</string>
+</resources>

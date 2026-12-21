@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="omk_title">OMK 密钥认证</string>
+    <string name="omk_summary">自定义软件 KeyMint（Keybox、应用路由）</string>
+    <string name="omk_category_general">常规</string>
+    <string name="omk_category_config">配置</string>
+    <string name="omk_status_title">状态</string>
+    <string name="omk_status_fmt">KeyMint 服务：%1$s\n已注入 keystore2：%2$s\n已启用：%3$s\n注入器：%4$s</string>
+    <string name="omk_enabled_title">启用 OMK</string>
+    <string name="omk_enabled_summary">将选中的应用路由到 OMK 软件 KeyMint</string>
+    <string name="omk_apps_title">使用 OMK 的应用</string>
+    <string name="omk_apps_summary_count">已选择 %1$d 个应用</string>
+    <string name="omk_keybox_title">Keybox</string>
+    <string name="omk_keybox_summary_fmt">来源：%1$s · 级别：%2$s · 有效：%3$s</string>
+    <string name="omk_patch_title">安全补丁级别</string>
+    <string name="omk_patch_summary_fmt">系统：%1$s · 厂商：%2$s</string>
+    <string name="omk_patch_dialog_message">输入安全补丁日期（YYYY-MM-DD），留空或点“自动”恢复系统值。</string>
+    <string name="omk_patch_hint">YYYY-MM-DD 或 auto</string>
+    <string name="omk_apply">应用</string>
+    <string name="omk_patch_auto">自动</string>
+    <string name="omk_yes">是</string>
+    <string name="omk_no">否</string>
+    <string name="omk_on">是</string>
+    <string name="omk_off">否</string>
+    <string name="omk_unknown">未知</string>
+    <string name="omk_keybox_installed">Keybox 已安装</string>
+    <string name="omk_op_failed">操作失败：%1$s</string>
+</resources>
